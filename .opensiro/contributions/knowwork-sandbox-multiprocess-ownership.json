@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "knowwork-sandbox-multiprocess-ownership",
+  "original_repository": "knowflow-ai/KnowWork",
+  "legacy_sources": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/knowwork-start-race-s2/CONTRIBUTION_HANDOFF.md",
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/knowwork-start-race-s2/CORRECTION_2026-11-14.md"
+  ],
+  "title": "Disproven synthetic sandbox-start race candidate",
+  "work_state": "CLOSED_NO_CHANGE",
+  "next_action": "need=FAIL: docker-py APIError(304) synthetic premise impossible in real client; original PR closed without merge; do not reapply or republish",
+  "source_revision": "033b49240ec49c7b8d3b43f1783b9b4d89425b5e",
+  "native_evidence": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/knowwork-start-race-s2/CORRECTION_2026-11-14.md"
+  ],
+  "work_branches": [],
+  "external_prs": [
+    "https://github.com/knowflow-ai/KnowWork/pull/4"
+  ],
+  "last_event_id": null
+}
